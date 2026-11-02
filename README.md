@@ -1,85 +1,57 @@
-<div align="center">
-
 # Mayank Srivastava
 
-### Data Science · Applied Machine Learning · Analytics Engineering
+### Python Development · Backend APIs · Machine Learning · Applied Data Science
 
-B.Tech CSE (Data Science) · AKTU · Expected 2027 · Greater Noida, India
+B.Tech CSE (Data Science) student at KCC Institute of Technology & Management (AKTU), expected June 2027. I build practical Python services, analytics workflows, dashboards, and machine-learning prototypes that turn messy data into useful decisions.
 
-[LinkedIn](https://www.linkedin.com/in/mayank-srivastava-076020215) · [Email](mailto:mayanksrivastava963@gmail.com) · [GitHub Repositories](https://github.com/Corvus06655?tab=repositories)
+## About me
 
-</div>
-
----
-
-## About
-
-I build data projects that connect **clean data, useful analysis, predictive models, and clear business decisions**. My work includes SQL analytics, Python data workflows, Power BI dashboards, feature engineering, model evaluation, and applied machine learning.
-
-During my Data Analytics Internship at **Skillfied Mentor**, I worked on data cleaning and reporting workflows, including standardizing 5,000+ records and automating 8+ KPI dashboards/reports. The internship work also reported improvements in data quality and reporting turnaround.
-
-I'm interested in opportunities where I can apply Python, SQL, analytics, and machine learning to practical problems — including **AI/ML internships, data/ML engineering, and analytics/BI roles**.
-
-## Tech stack
-
-| Area | Tools |
-| --- | --- |
-| **Programming & data** | Python, SQL, Pandas, NumPy |
-| **Analytics & visualization** | Power BI, DAX, Power Query, Excel, Matplotlib, Seaborn, EDA |
-| **Machine learning** | scikit-learn, regression, classification, feature engineering, model evaluation |
-| **Databases** | PostgreSQL, MySQL, SQLite |
-| **Workflow** | Git, GitHub, Jupyter Notebook, VS Code |
+- Building FastAPI and SQLAlchemy services with JWT authentication, Argon2 password hashing, scheduled health checks, and PostgreSQL/SQLite support.
+- Applying Pandas, scikit-learn, XGBoost, and CatBoost to forecasting, classification, feature engineering, and model evaluation.
+- Comfortable with Power BI, DAX, Power Query, SQL, Docker, pytest, GitHub Actions, React, Vite, and Render.
+- Currently working as an AI/ML Intern at Bharuwa Solutions (a Patanjali Group company), developing short-term FMCG demand forecasting workflows.
 
 ## Featured projects
 
-These are selected projects that demonstrate different parts of my workflow. Each repository includes its own scope, methodology, and limitations.
+### ApiPulse — API Monitoring & Observability Dashboard
+FastAPI/SQLAlchemy backend with registration and login, Argon2 password hashing, 30-minute JWT access tokens, owner-scoped CRUD, scheduled 60-second HTTP health checks, uptime/latency/error history, pytest and Node tests, and a React dashboard deployed with Render.
 
-### 1. Predictive modeling and ML
+### StockWise — Inventory & Vendor Intelligence
+Full-stack FastAPI and React/Vite demonstration for inventory monitoring, freight-cost estimation, and invoice screening. Includes Pydantic validation, a Random Forest freight-cost model evaluated on a chronological holdout, Docker support, and Render deployment. Invoice screening is a rule-based review aid, not fraud detection.
 
-| Project | What it demonstrates |
-| --- | --- |
-| [Inventory Demand Forecasting](https://github.com/Corvus06655/inventory-demand-forecasting) | Baseline vs. ML model comparison, demand forecasting, evaluation metrics, and a preliminary reorder estimate. |
-| [Inventory & Vendor Intelligence](https://github.com/Corvus06655/inventory-ml-engineering) | Freight-cost prediction, SQL-based invoice exception rules, and a Streamlit interface. |
-| [Telecom Customer Retention & Churn Analytics](https://github.com/Corvus06655/telecom-customer-churn-ml-analytics) | Churn segmentation and classification-model evaluation using customer-level data. |
+### FMCG Demand Forecasting & Replenishment
+Notebook-based research prototype forecasting the next seven days of product demand using lag, rolling, recency, sales-gap, price, promotion, and calendar features. Compares XGBoost and category-level CatBoost with chronological validation, a seven-day gap, baseline comparisons, and preliminary reorder suggestions.
 
-### 2. Business intelligence and decision support
+### Telecom Customer Churn ML Analytics
+Analysis of 7,043 customer records across contract, tenure, payment, internet-service, and senior-citizen segments. Benchmarks Logistic Regression, Decision Tree, Random Forest, and KNN against a majority-class baseline, with validation checks and GitHub Actions automation.
 
-| Project | What it demonstrates |
-| --- | --- |
-| [Digital Payment Reliability Analytics](https://github.com/Corvus06655/digital-payment-reliability-analytics) | Power BI dashboard for transaction volume, payment outcomes, service mix, and KPI trends. |
-| [Hotel Revenue & Operations Intelligence](https://github.com/Corvus06655/hotel-revenue-operations-intelligence) | Revenue, occupancy, ADR, cancellations, and property-level operational analysis. |
-| [Olist E-Commerce Analytics](https://github.com/Corvus06655/Olist-Ecommerce-Analytics) | Multi-page Power BI analysis of marketplace sales, sellers, delivery, and customer experience. |
+### Olist E-Commerce Analytics Dashboard
+Four-page Power BI report covering executive overview, product and seller performance, delivery and experience, and customer insights using the Brazilian Olist dataset. Includes reusable DAX measures for revenue, orders, delivery timeliness, reviews, and repeat-customer KPIs.
 
-### 3. SQL and customer/revenue analytics
+## Experience
 
-| Project | What it demonstrates |
-| --- | --- |
-| [Music Store Revenue & Customer Intelligence](https://github.com/Corvus06655/music-store-revenue-customer-intelligence) | Relational SQL analysis across customers, invoices, tracks, genres, and revenue. |
-| [Bank Marketing Campaign Analytics](https://github.com/Corvus06655/bank-marketing-campaign-analytics) | Campaign analysis with Python and PostgreSQL, focused on subscription patterns and business questions. |
-| [Retail Sales & Branch Performance](https://github.com/Corvus06655/retail-sales-branch-performance) | Data validation, SQL analysis, branch performance, category mix, and transaction trends. |
+- **AI/ML Intern — Bharuwa Solutions Pvt. Ltd.** (Sep 2026 – Present): seven-day FMCG demand forecasting and reorder suggestions.
+- **Data Analysis Using Python Intern — Auspify Technologies** (Aug 2026 – Sep 2026): four-page Power BI dashboard on Brazilian e-commerce data.
+- **Data Analytics Intern — Skillfied Mentor** (Jun 2026 – Jul 2026): cleaned and profiled 41,188 bank-marketing records and analyzed campaign segments.
 
-**Browse all projects:** [github.com/Corvus06655](https://github.com/Corvus06655?tab=repositories)
+## Tech stack
+
+**Programming:** Python, SQL  
+**Backend:** FastAPI, REST APIs, SQLAlchemy, Pydantic, JWT, Argon2, APScheduler, Swagger/OpenAPI  
+**ML & data:** Pandas, NumPy, scikit-learn, XGBoost, CatBoost, Matplotlib, Seaborn, Jupyter  
+**Databases & BI:** PostgreSQL, MySQL, SQLite, Power BI, DAX, Power Query, Excel  
+**Engineering:** Git, GitHub Actions, Docker, pytest, React, Vite, Render, VS Code
 
 ## Education & certifications
 
-- **B.Tech in Data Science** — Dr. A.P.J. Abdul Kalam Technical University (AKTU), expected 2027
-- **SQL Basic, Intermediate & Advanced** — HackerRank
-- **Machine Learning Using Python, Power BI, Data Analytics** — Simplilearn SkillUp
-- **24-Hour Coding Club** — Voyager Coding Club, KCC Institute
+- B.Tech, Computer Science and Engineering (Data Science), KCC Institute of Technology & Management — expected June 2027, CGPA 7.61/10
+- Machine Learning Using Python, Power BI, Data Analytics — Simplilearn SkillUp
+- Data Analytics Internship Certificate — Skillfied Mentor
+- HackerRank SQL — Basic, Intermediate, Advanced
+- Codeforces 24-hour Code-A-Thon — Voyager Coding Club, KCC Institute
 
-## How I work
+## Connect
 
-1. Define the business or engineering question before choosing a tool.
-2. Validate data and document assumptions before interpreting results.
-3. Compare methods using appropriate metrics and validation.
-4. Communicate findings clearly, including limitations and next steps.
-
----
-
-<div align="center">
-
-**Let's connect**
-
-[LinkedIn](https://www.linkedin.com/in/mayank-srivastava-076020215) · [Email](mailto:mayanksrivastava963@gmail.com)
-
-</div>
+- [LinkedIn](https://www.linkedin.com/in/mayank-srivastava-076020215)
+- [Email](mailto:im.mayanks57@gmail.com)
+- [GitHub repositories](https://github.com/Corvus06655?tab=repositories)
