@@ -1,57 +1,36 @@
 # Mayank Srivastava
 
-### Python Development · Backend APIs · Machine Learning · Applied Data Science
+**Software Engineer Intern at Eyroviz Technologies** · Python, computer vision & applied ML
 
-B.Tech CSE (Data Science) student at KCC Institute of Technology & Management (AKTU), expected June 2027. I build practical Python services, analytics workflows, dashboards, and machine-learning prototypes that turn messy data into useful decisions.
+I build video systems with Python, FastAPI, PyTorch and OpenCV. I design my projects so people can check the results. In TrafficVision, you can replay the annotated footage. In EvidenceAtlas, you can open the exact passage behind an answer.
 
-## About me
+[LinkedIn](https://www.linkedin.com/in/mayank-srivastava-076020215) · [Email](mailto:im.mayanks57@gmail.com) · [All repositories](https://github.com/Corvus06655?tab=repositories)
 
-- Building FastAPI and SQLAlchemy services with JWT authentication, Argon2 password hashing, scheduled health checks, and PostgreSQL/SQLite support.
-- Applying Pandas, scikit-learn, XGBoost, and CatBoost to forecasting, classification, feature engineering, and model evaluation.
-- Comfortable with Power BI, DAX, Power Query, SQL, Docker, pytest, GitHub Actions, React, Vite, and Render.
-- Currently working as an AI/ML Intern at Bharuwa Solutions (a Patanjali Group company), developing short-term FMCG demand forecasting workflows.
+## [EvidenceAtlas](https://github.com/Corvus06655/evidenceatlas) · Research with traceable citations
 
-## Featured projects
+I built a multi-agent research assistant using retrieval-augmented generation (RAG). LangGraph routes questions to web search, PDF retrieval or both. ChromaDB retrieves relevant passages. Each PDF citation points to a page and passage ID. Rule-based checks flag conflicting or insufficient evidence.
 
-### ApiPulse — API Monitoring & Observability Dashboard
-FastAPI/SQLAlchemy backend with registration and login, Argon2 password hashing, 30-minute JWT access tokens, owner-scoped CRUD, scheduled 60-second HTTP health checks, uptime/latency/error history, pytest and Node tests, and a React dashboard deployed with Render.
+**231 tests passed** with mocked providers. GitHub Actions runs the suite on Python 3.11 and 3.12.
 
-### StockWise — Inventory & Vendor Intelligence
-Full-stack FastAPI and React/Vite demonstration for inventory monitoring, freight-cost estimation, and invoice screening. Includes Pydantic validation, a Random Forest freight-cost model evaluated on a chronological holdout, Docker support, and Render deployment. Invoice screening is a rule-based review aid, not fraud detection.
+[Architecture](https://github.com/Corvus06655/evidenceatlas#architecture) · [Test suite](https://github.com/Corvus06655/evidenceatlas/tree/main/tests) · [CI results](https://github.com/Corvus06655/evidenceatlas/actions/runs/44968654523)
 
-### FMCG Demand Forecasting & Replenishment
-Notebook-based research prototype forecasting the next seven days of product demand using lag, rolling, recency, sales-gap, price, promotion, and calendar features. Compares XGBoost and category-level CatBoost with chronological validation, a seven-day gap, baseline comparisons, and preliminary reorder suggestions.
+## Selected projects
 
-### Telecom Customer Churn ML Analytics
-Analysis of 7,043 customer records across contract, tenure, payment, internet-service, and senior-citizen segments. Benchmarks Logistic Regression, Decision Tree, Random Forest, and KNN against a majority-class baseline, with validation checks and GitHub Actions automation.
-
-### Olist E-Commerce Analytics Dashboard
-Four-page Power BI report covering executive overview, product and seller performance, delivery and experience, and customer insights using the Brazilian Olist dataset. Includes reusable DAX measures for revenue, orders, delivery timeliness, reviews, and repeat-customer KPIs.
+| Project | What I built |
+| --- | --- |
+| **[TrafficVision AI](https://github.com/Corvus06655/trafficvision-ai)** | A video pipeline that tracks vehicles with YOLO and ByteTrack. It estimates traffic density and returns an annotated MP4. [Backend](https://github.com/Corvus06655/trafficvision-ai/tree/main/backend) |
+| **[ApiPulse](https://github.com/Corvus06655/ApiPulse-API-Monitoring-Observability-Dashboard)** | A FastAPI service that checks endpoints every 60 seconds. Each user gets a React dashboard with uptime, latency and failure history. [API routes](https://github.com/Corvus06655/ApiPulse-API-Monitoring-Observability-Dashboard#api-routes) |
+| **[Demand forecasting](https://github.com/Corvus06655/fmcg-demand-forecasting-replenishment)** | A seven-day forecast for FMCG products. I compared XGBoost and CatBoost with a 30-day average on a chronological holdout. [Notebook](https://github.com/Corvus06655/fmcg-demand-forecasting-replenishment/blob/main/notebooks/demand_forecasting.ipynb) |
 
 ## Experience
 
-- **AI/ML Intern — Bharuwa Solutions Pvt. Ltd.** (Sep 2026 – Present): seven-day FMCG demand forecasting and reorder suggestions.
-- **Data Analysis Using Python Intern — Auspify Technologies** (Aug 2026 – Sep 2026): four-page Power BI dashboard on Brazilian e-commerce data.
-- **Data Analytics Intern — Skillfied Mentor** (Jun 2026 – Jul 2026): cleaned and profiled 41,188 bank-marketing records and analyzed campaign segments.
+**Eyroviz Technologies** · Software Engineer Intern · Nov 2026 – present  
+Added IP camera discovery, scheduled recording and stream reconnection to Intelligent-VMS. Built visitor logs and alerts with FastAPI and PostgreSQL.
 
-## Tech stack
+**Bharuwa Solutions (Patanjali Group)** · AI/ML Intern · Sep – Nov 2026  
+Built a Python pipeline that turned daily sales into weekly demand forecasts and reorder suggestions for planners.
 
-**Programming:** Python, SQL  
-**Backend:** FastAPI, REST APIs, SQLAlchemy, Pydantic, JWT, Argon2, APScheduler, Swagger/OpenAPI  
-**ML & data:** Pandas, NumPy, scikit-learn, XGBoost, CatBoost, Matplotlib, Seaborn, Jupyter  
-**Databases & BI:** PostgreSQL, MySQL, SQLite, Power BI, DAX, Power Query, Excel  
-**Engineering:** Git, GitHub Actions, Docker, pytest, React, Vite, Render, VS Code
+**Earlier analytics internships** · Jun – Sep 2026  
+Built an [e-commerce dashboard](https://github.com/Corvus06655/Olist-Ecommerce-Analytics) in Power BI at Auspify Technologies and used Python and SQL to explore [41,188 bank marketing records](https://github.com/Corvus06655/bank-marketing-campaign-analytics) at Skillfied Mentor.
 
-## Education & certifications
-
-- B.Tech, Computer Science and Engineering (Data Science), KCC Institute of Technology & Management — expected June 2027, CGPA 7.61/10
-- Machine Learning Using Python, Power BI, Data Analytics — Simplilearn SkillUp
-- Data Analytics Internship Certificate — Skillfied Mentor
-- HackerRank SQL — Basic, Intermediate, Advanced
-- Codeforces 24-hour Code-A-Thon — Voyager Coding Club, KCC Institute
-
-## Connect
-
-- [LinkedIn](https://www.linkedin.com/in/mayank-srivastava-076020215)
-- [Email](mailto:im.mayanks57@gmail.com)
-- [GitHub repositories](https://github.com/Corvus06655?tab=repositories)
+**Education** · B.Tech in Computer Science & Engineering (Data Science), KCC Institute of Technology & Management · Expected June 2027
