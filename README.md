@@ -1,4 +1,5 @@
 # Mayank Srivastava
+**Python Backend / AI | B.Tech expected June 2027**
 
 **Software Engineer Intern at Eyroviz Technologies**  
 **Former AI/ML Intern at Patanjali** · Bharuwa Solutions Pvt. Ltd.
@@ -10,33 +11,7 @@ I started in data analytics and moved into machine learning at Patanjali, where 
 **B.Tech CSE (Data Science)** · KCC Institute of Technology & Management, AKTU · Expected June 2027  
 Greater Noida, India · [LinkedIn](https://www.linkedin.com/in/mayank-srivastava-076020215) · [Email](mailto:im.mayanks57@gmail.com)
 
-[Technical skills](#technical-skills) · [Experience](#experience) · [Selected projects](#selected-projects)
-
-## Technical skills
-
-**Languages and web**  
-Python, SQL, TypeScript, FastAPI, Pydantic, SQLAlchemy, PostgreSQL, React
-
-**Machine learning**  
-PyTorch, scikit-learn, XGBoost, CatBoost, time-series forecasting, model evaluation
-
-**Computer vision and video**  
-OpenCV, YOLO, ByteTrack, YuNet, SFace, AuraFace, RTSP, ONVIF, FFmpeg, HLS
-
-**Retrieval-augmented generation (RAG)**  
-Embeddings, ChromaDB, hybrid vector and BM25 search, reciprocal rank fusion (RRF), reranking, parent-child retrieval, metadata filtering, RAG evaluation
-
-**Generative AI and LLMs**  
-Prompt engineering, structured outputs, streaming, Ollama, LoRA/QLoRA, guardrails, LLM evaluation
-
-**AI agents**  
-LangChain tools and agents, LCEL, LangGraph checkpointing, tool calling, memory, MCP, multi-agent systems
-
-**Data and analytics**  
-pandas, NumPy, Power BI, DAX, Power Query, Jupyter, Matplotlib, Seaborn
-
-**Development and testing**  
-Git, Docker, pytest, GitHub Actions, Streamlit, PyMuPDF
+[Experience](#experience) · [Selected projects](#selected-projects) · [Technical skills](#technical-skills)
 
 ## Experience
 
@@ -64,7 +39,7 @@ Analyzed 41,188 bank marketing records. The term deposit subscription rate was 1
 
 I used LangGraph to route questions to web search, PDF retrieval or both. ChromaDB retrieves passages, and the answer cites page numbers and passage IDs. Rule-based checks flag conflicting or insufficient evidence.
 
-**231 tests passed** with mocked providers on Python 3.11 and 3.12.  
+Tests use mocked providers; CI results are linked below.
 [Architecture](https://github.com/Corvus06655/evidenceatlas#architecture) · [End-to-end tests](https://github.com/Corvus06655/evidenceatlas/blob/main/tests/test_end_to_end.py) · [CI results](https://github.com/Corvus06655/evidenceatlas/actions/runs/51827631239)
 
 ### Interactive demos
@@ -93,3 +68,11 @@ I combined a freight cost model with invoice review rules. Choose **Try a workfl
 - **[Telecom churn](https://github.com/Corvus06655/telecom-customer-churn-ml-analytics)** — Built a FastAPI prediction service around a logistic regression benchmark with a stratified train/test split. [API guide](https://github.com/Corvus06655/telecom-customer-churn-ml-analytics#fastapi-prediction-service)
 
 [All repositories](https://github.com/Corvus06655?tab=repositories)
+
+
+## Technical skills
+
+- **Backend:** Python, SQL, FastAPI, Pydantic, SQLAlchemy, PostgreSQL; React and TypeScript
+- **AI/ML:** LangGraph, ChromaDB, retrieval-augmented generation, scikit-learn, XGBoost, CatBoost, model evaluation
+- **Computer vision:** OpenCV, YOLO, ByteTrack, YuNet, SFace, AuraFace
+- **Engineering:** Git, Docker, pytest, GitHub Actions
